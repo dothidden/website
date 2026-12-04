@@ -7,4 +7,4 @@ draft: false
 
 | Title <div style="width:290px"></div> | Speaker <div style="width:90px"></div> | Place <div style="width:100px"></div> | Datetime <div style="width:150px"></div> | Slides <div style="width:40px"></div> |
 | :---: | :-----: |:------------------------------------:| :------: | :----: |
-| The State of Government Bug Bounties | Honesty | Room 503 @ PBT | 25 Nov 2026 18:00 | N/A |
+| The State of Government Bug Bounties | Honesty | Room 503 @ PBT | 25 Nov 2026 18:00 | [Link](https://docs.google.com/presentation/d/1D2_oTeCBbJWghrmeh9CzlpSXdlJ9R_PaU6NbRzwWOKw/edit?usp=sharing) |
