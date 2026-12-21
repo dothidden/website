@@ -12,4 +12,9 @@ Not sure if your idea would make a good talk? Leave us a message and we will rea
 
 | Title <div style="width:290px"></div> | Speaker <div style="width:90px"></div> | Place <div style="width:100px"></div> | Datetime <div style="width:150px"></div> | Slides <div style="width:40px"></div> |
 | :---: | :-----: |:------------------------------------:| :------: | :----: |
-| Your Idea Here | You | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
+| AI horror stories | zenbassi | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
+| Challenge Accepted | Mega | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link](https://github.com/dothidden/slides/blob/main/main.pdf) |
+| Don't Trust. Verify. | chanca | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link](https://docs.google.com/presentation/d/1id4_ZPLBAzml69DiqEqyhTSWV8QKhEPO95NQ7e5UzYM/edit?usp=sharing) |
+| Is your App Store app unbreakable? | vlaxcs | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link]() |
+| 2008 phones are dead; long live 2008 phones | Theodor | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
+| I was bored | MettleSphee | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
