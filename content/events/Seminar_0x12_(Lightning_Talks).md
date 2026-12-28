@@ -17,4 +17,4 @@ Not sure if your idea would make a good talk? Leave us a message and we will rea
 | Don't Trust. Verify. | chanca | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link](https://docs.google.com/presentation/d/1id4_ZPLBAzml69DiqEqyhTSWV8QKhEPO95NQ7e5UzYM/edit?usp=sharing) |
 | Is your App Store app unbreakable? | vlaxcs | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link](https://dot.hidden.vlaxcs.dev) |
 | 2008 phones are dead; long live 2008 phones | Theodor | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
-| I was bored | MettleSphee | Room 503 @ PBT | 16 Dec 2026 18:00 | N/A |
+| I was bored | MettleSphee | Room 503 @ PBT | 16 Dec 2026 18:00 | [Link](https://docs.google.com/presentation/d/1wraSJZCA2h_GND8EL3HJuC4vBJ4YGCfx/edit?usp=sharing) |
